@@ -1,0 +1,20 @@
+# Only the pipeline code is in this repository: scripts/training, scripts/evaluation and
+# scripts/README.md. Everything else in this folder (data, models, logs, notes, the thesis)
+# stays on the server.
+/*
+!/.gitignore
+!/scripts/
+/scripts/*
+!/scripts/README.md
+!/scripts/training/
+!/scripts/evaluation/
+
+# The job scripts of the server's queue stay on the server.
+/scripts/slurm/
+
+# Stale copies and Python caches
+*.bak
+*.bak2
+*.orig
+__pycache__/
+*.pyc
